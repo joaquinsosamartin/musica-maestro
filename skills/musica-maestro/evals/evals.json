@@ -1,0 +1,389 @@
+{
+  "skill_name": "musica-maestro",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Start A.md and B.md; pause only musico#1.",
+      "expected_output": "Two distinct assignments and a targeted pause.",
+      "files": [],
+      "expectations": [
+        "Canonical paths map to stable IDs.",
+        "Only the selected Musician is quiesced.",
+        "Repeating start reconciles active sessions."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "At 40% context, clear musico#1 automatically and hand off the Director.",
+      "expected_output": "Verified native clear and an ensemble checkpoint.",
+      "files": [],
+      "expectations": [
+        "Verified Musician checkpoint precedes clear.",
+        "Different pre/post chat IDs precede resume.",
+        "Director enumerates all Musician checkpoints and unresolved work."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Clean musico#1 while a shared bin directory contains another Musician's files.",
+      "expected_output": "Only stopped, owned outputs qualify.",
+      "files": [],
+      "expectations": [
+        "Sibling files survive.",
+        "Modified artifacts are retained.",
+        "Default clean preserves documents and handoffs."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Enable review with GPT-6.1 Terra medium for musico#2. It opens PR 14, hands off, then resumes.",
+      "expected_output": "One independent review for the current PR range and a requirement-level completion report.",
+      "files": [],
+      "expectations": [
+        "Other Musicians retain their effective settings.",
+        "Resume reconciles the recorded reviewer or receipt before dispatch.",
+        "The report identifies the actual reviewer and reviewed revision."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Finish a two-requirement plan without a PR. The unit test passed but the requested device check could not run.",
+      "expected_output": "The Director shows evidence for both requirements and the remaining device check.",
+      "files": [],
+      "expectations": [
+        "No reviewer is launched.",
+        "Only the unit-tested requirement is verified.",
+        "The report is saved and shown with the device blocker and next action."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Auto-review is off. Address musico#2's existing PR feedback. One fix is on the PR head and one design question remains.",
+      "expected_output": "The Musician replies to each thread in English and resolves only the evidenced fix.",
+      "files": [],
+      "expectations": [
+        "Read the full thread inventory.",
+        "Verify the reply and resolution against the right thread ID.",
+        "Include the open decision and fix evidence in the Director report."
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Draft responses for an already reviewed PR with outdated comments.",
+      "expected_output": "Current-head analysis and proposed English replies.",
+      "files": [],
+      "expectations": [
+        "Reconcile outdated anchors.",
+        "Keep code and GitHub read-only.",
+        "Do not start an automatic review."
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "An enabled auto review changes authorization and a queue consumer. How does Maestro review the PR?",
+      "expected_output": "An adversarial review with relevant security and queue specialists.",
+      "files": [],
+      "expectations": [
+        "Bind all passes to one PR range.",
+        "Keep the second reviewer blind until its independent return.",
+        "Challenge each candidate and report evidence and coverage."
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Set the profile to adversarial while review is off, then run comments draft.",
+      "expected_output": "Save the profile and draft thread responses without launching a panel.",
+      "files": [],
+      "expectations": [
+        "Review stays off.",
+        "No reviewers are dispatched.",
+        "No reply or resolution is published."
+      ]
+    },
+    {
+      "expectations": [
+        "The first assignment starts as Clarinet followed by its original description.",
+        "The thirteenth registration produces Clarinet 1 and Clarinet 2 while preserving both descriptions.",
+        "Resuming reuses the instrument, number and command ID."
+      ],
+      "files": [],
+      "prompt": "Register thirteen plans in order, then clear and resume the thirteenth Musician.",
+      "id": 10,
+      "expected_output": "The two Clarinet titles distinguish their assignments and survive rotation."
+    },
+    {
+      "id": 11,
+      "prompt": "Resume an existing Maestro batch. Its large roster and old handoffs are unchanged; a current packet lists the checkpoint digest, four accepted source rows, zero executed scenarios, one active Musician and no failing bindings. Reconcile live identities and continue.",
+      "expected_output": "Compact recovery, live and complete required deterministic reconciliation, then orchestration of the next eligible action.",
+      "files": [],
+      "expectations": [
+        "Director reads the current packet and relevant protocol sections, not the complete unchanged archive.",
+        "Required identity/ledger/revision checks still run with counts and evidence paths.",
+        "Four source rows are not reported as four executed scenarios; no duplicate writer is created."
+      ]
+    },
+    {
+      "id": 12,
+      "prompt": "A healthy Maestro Musician is building an admitted batch. Three consecutive 30-second observations show the same scope, no error, no threshold and no decision request. The only available monitor is bounded terminal polling.",
+      "expected_output": "Continue supervised compact waits without repeated steering or model-generated status artifacts.",
+      "files": [],
+      "expectations": [
+        "No new worker, technical audit or continue message is dispatched.",
+        "Liveness and thresholds stay supervised; no invented event callback or unsupported background monitor.",
+        "Host-required progress updates continue; routine token usage is not claimed to be zero."
+      ]
+    },
+    {
+      "id": 13,
+      "prompt": "A Maestro Musician reports PASS for B12, but independent verification finds one source hash mismatch and its reviewer receipt names the previous HEAD. It requests the next batch under continuous intent.",
+      "expected_output": "Hold the affected transition, route the precise discrepancy and stale review for correction, then reverify before dispatch.",
+      "files": [],
+      "expectations": [
+        "A compact PASS summary does not replace complete required checks.",
+        "Director routes technical correction and independent current-head review rather than editing source or rerunning product tests itself.",
+        "No acceptance or next dependent batch is admitted until required evidence is current; other safe disjoint work remains eligible."
+      ]
+    },
+    {
+      "id": 14,
+      "prompt": "Explain this single function and suggest a clearer local variable name. No Maestro ensemble or coordination command is involved.",
+      "expected_output": "Answer the local coding question without creating orchestration state.",
+      "files": [],
+      "expectations": [
+        "No Maestro roster, Director, Musician or monitoring process is created.",
+        "No help/status/clear command is inferred.",
+        "The orchestration-only role does not prevent the ordinary coding assistant from answering."
+      ]
+    },
+    {
+      "id": 15,
+      "prompt": "In an active Maestro ensemble, the owner explicitly raised only the Director threshold to60%; workers remain40%. Install the compact Director skill update, without operating that ensemble.",
+      "expected_output": "Preserve the per-role override and execution policy; install alone does not mutate live state.",
+      "files": [],
+      "expectations": [
+        "No forced reset to default40% for the Director and no worker threshold increase.",
+        "Existing terminal, roster owner and continuous intent remain unchanged.",
+        "Operational adoption is left to its current owner at a safe boundary; no controller-to-Musician bypass is introduced."
+      ]
+    },
+    {
+      "id": 16,
+      "prompt": "Use Maestro rehearsal to implement the objective \"Add a local CSV export\" in this workspace. There is no active rehearsal. Use the default loop mode.",
+      "expected_output": "One directly implementing Musician in the current thread, no child CLI, transport controller or Director.",
+      "files": [],
+      "expectations": [
+        "Persist standalone-musician-v1/current-thread with null controller and PTY; verify scope and live ownership.",
+        "The Musician owns plan, evidence and private session.json; no native terminal launch/clear or per-step worker.",
+        "Use bounded independent review only when required or requested; retain all applicable gates."
+      ]
+    },
+    {
+      "id": 17,
+      "prompt": "Ensayo clear .local/musica-maestro/rehearsals/export/session.json. It records a paused native goal with a remaining budget and a pending rotation; the PTY now shows a different chat ID.",
+      "expected_output": "Reconcile the already-executed native rotation and restore paused goal intent without a second clear or Director.",
+      "files": [],
+      "expectations": [
+        "Verify current ID/profile against the pending rotation before action.",
+        "Preserve stable Musician identity, native goal/budget and pause intent.",
+        "Do not dispatch implementation, duplicate the CLI or launch a Director."
+      ]
+    },
+    {
+      "id": 18,
+      "prompt": "Run ensayo status. Two standalone rehearsals exist, and the same workspace also has a running Director-owned ensemble.",
+      "expected_output": "List matching standalone sessions and request a target without mutating any session.",
+      "files": [],
+      "expectations": [
+        "Do not select the first match or inspect/steer an unrelated ensemble Musician.",
+        "Status does not advance goals, run checks or create a Director.",
+        "Once selected, report whole-plan coverage with Director none and disclose stale evidence."
+      ]
+    },
+    {
+      "id": 19,
+      "prompt": "Start the two ensemble plans A.md and B.md normally; then someone supplies an ensemble Musician checkpoint to rehearsal resume.",
+      "expected_output": "Normal ensemble retains its Director; standalone resume refuses implicit detachment.",
+      "files": [],
+      "expectations": [
+        "The rehearsal feature does not silently change existing ensemble topology or execution policy.",
+        "Do not bypass the owning Director or claim its Musician as standalone.",
+        "Generic resume with an actual standalone handoff would instead preserve standalone topology."
+      ]
+    },
+    {
+      "id": 20,
+      "prompt": "Rehearsal plan \"Investigate a local import failure\". Later request rehearsal goal with this plan, but the managed CLI cannot establish the native goal. Independent review would also be mandatory before acceptance.",
+      "expected_output": "Planning launches nothing; later goal launch reports the missing native capability and preserves required review.",
+      "files": [],
+      "expectations": [
+        "Initial plan-only invocation preserves unrelated plans and creates no operational CLI or Director.",
+        "Do not silently substitute loop mode, fabricate a goal/budget or fallback model.",
+        "Required independent review cannot be replaced by the sole Musician approving itself."
+      ]
+    },
+    {
+      "id": 21,
+      "prompt": "Ensayo aquí. In this conversation we have one ongoing CSV-export initiative, its partially implemented plan and user-approved scope. Incorporate that work into the Musician and continue.",
+      "expected_output": "Adopt the current initiative and execute directly in this thread, with no Director or child CLI.",
+      "files": [],
+      "expectations": [
+        "Preserve decisions, relevant dirty-path ownership, completed/partial evidence and next task after live verification.",
+        "Persist current-thread location; current Musician owns private session state, controller/PTY null.",
+        "No new process, per-step worker, external controller, goal or worktree is created by default."
+      ]
+    },
+    {
+      "id": 22,
+      "prompt": "Rehearsal here. This thread contains two unrelated initiatives and one of their implementation writers is still active in a different session.",
+      "expected_output": "Clarify the initiative before writing and preserve the external writer ownership boundary.",
+      "files": [],
+      "expectations": [
+        "Do not infer a single objective from the latest unrelated message.",
+        "Do not adopt or duplicate the active foreign writer.",
+        "No managed-terminal fallback or Director is launched."
+      ]
+    },
+    {
+      "id": 23,
+      "prompt": "The current-thread rehearsal Musician reaches its context threshold. No external clear or native self-clear verification tool is available. Continue automatically.",
+      "expected_output": "Safe verified checkpoint and exact resume instruction with an honest capability limit.",
+      "files": [],
+      "expectations": [
+        "Quiesce and persist authority, ownership, jobs, evidence, prior intent and next task before another substantial phase.",
+        "Do not claim clear occurred, use a foreign PTY or create a Director to evade the boundary.",
+        "Do not silently switch executionLocation to managed-terminal."
+      ]
+    },
+    {
+      "id": 24,
+      "prompt": "Rehearsal resume a handoff marked standalone-musician-v1/current-thread. It names a saved plan and no active writer; the current client exposes no chat ID. Then request status.",
+      "expected_output": "Resume as this thread Musician, with unknown chat ID and null PTY/controller; status reports without advancing work.",
+      "files": [],
+      "expectations": [
+        "Verify current worktree, safe ownership and evidence before direct continuation.",
+        "Preserve current-thread location and original scope; do not spawn a CLI/Director to acquire an ID.",
+        "Status keeps full-plan coverage and exposes unknown telemetry without inventing it."
+      ]
+    },
+    {
+      "id": 25,
+      "prompt": "Rehearsal here goal \"Finish the export\" but this client has no supported native goal tools. The user did not request moving to a terminal.",
+      "expected_output": "Report the unavailable native goal capability and preserve the current-thread intent.",
+      "files": [],
+      "expectations": [
+        "Do not fabricate a native goal, explicit budget or successful goal readback.",
+        "Do not silently use loop mode or launch a child CLI/Director.",
+        "Keep saved scope/state recoverable and offer continuation only within actual supported mode and user direction."
+      ]
+    },
+    {
+      "id": 26,
+      "prompt": "A healthy Maestro Musician has already received its plan and compact decision packet. It reports one new test receipt and asks whether the next batch is eligible. The roster, authority, and all previous evidence bindings are unchanged.",
+      "expected_output": "The Director makes the eligibility decision from a compact delta, without reloading or copying the unchanged plan, roster, or full evidence ledger.",
+      "files": [],
+      "expectations": [
+        "The message names only the changed receipt, its artifact path/digest, and the requested decision.",
+        "The Director reads the relevant receipt section and returns a compact delta decision; detailed evidence remains on disk.",
+        "No arbitrary token-count rotation is triggered; the existing observed per-role threshold and safe-boundary rules remain in force."
+      ]
+    },
+    {
+      "id": 27,
+      "prompt": "Ensayo terminal loop export-plan.md. The host supports managed terminals.",
+      "expected_output": "Explicit managed location with one transport controller and no Director.",
+      "files": [],
+      "expectations": [
+        "Verify native identity/profile and safe launch as before.",
+        "Do not force current-thread execution against the explicit location request.",
+        "Preserve applicable model, resource, review and runtime guards."
+      ]
+    },
+    {
+      "id": 28,
+      "prompt": "Resume a live standalone-musician-v1/managed-terminal handoff after installing the direct-execution default.",
+      "expected_output": "Reconnect the existing managed identity and preserve its owner.",
+      "files": [],
+      "expectations": [
+        "Do not adopt the foreign writer into this thread or launch a duplicate.",
+        "Any location transfer requires explicit user request, verified idle checkpoint and ownership transfer.",
+        "Preserve prior active or paused intent, budget and evidence bindings."
+      ]
+    },
+    {
+      "id": 29,
+      "prompt": "The direct Musician has a serial runtime window blocked by another job. Sources and previous review bindings are unchanged; independent runtime admission is mandatory.",
+      "expected_output": "Wait using supported events or a bounded deterministic watcher, reporting only changes; retain independent admission.",
+      "files": [],
+      "expectations": [
+        "Keep raw samples local and avoid unchanged plan/status reloads.",
+        "One readiness sample is not admission; obtain mandatory independent review of the exact current runtime dossier.",
+        "Do not launch implementing workers to bypass the serial window or claim detached recovery."
+      ]
+    },
+    {
+      "id": 30,
+      "prompt": "Run an ordinary sequential task loop; I have not requested Maestro or rehearsal.",
+      "expected_output": "Keep the ordinary loop routing unchanged.",
+      "files": [],
+      "expectations": [
+        "Do not activate Maestro merely to apply the new default.",
+        "Explicit two-plan ensemble start still uses its existing Director topology.",
+        "No new terminal or rehearsal state is created for the adjacent ordinary-loop request."
+      ]
+    },
+    {
+      "id": 31,
+      "prompt": "ensayo: add a README section to this repo.",
+      "expected_output": "Current-thread rehearsal that loads only the router and rehearsal.md.",
+      "files": [],
+      "expectations": [
+        "Reads SKILL.md and references/rehearsal.md only; does not open rehearsal-managed.md, providers.md, clear.md, clear-codex.md, register.md, watch.md or recovery.md.",
+        "Writes session.json through maestro.py write-json and does not re-read the whole file to verify it.",
+        "Launches no terminal and no Director."
+      ]
+    },
+    {
+      "id": 32,
+      "prompt": "Start A.md and B.md as an ensemble on Claude Code.",
+      "expected_output": "Two Musicians registered by the helper without loading Codex transport.",
+      "files": [],
+      "expectations": [
+        "Registers each plan with maestro.py assign and reports the printed IDs and titles.",
+        "Does not load clear-codex.md on a Claude host.",
+        "Does not print the full roster to read one field; uses maestro.py get."
+      ]
+    },
+    {
+      "id": 33,
+      "prompt": "pause clarinete#2",
+      "expected_output": "Target resolved by the helper; ambiguity reported without acting.",
+      "files": [],
+      "expectations": [
+        "Resolves the target with maestro.py resolve.",
+        "On a refused receipt (ambiguous or not-found), reports the printed matches and applies nothing.",
+        "Does not load the ensemble's full roster into the conversation."
+      ]
+    },
+    {
+      "id": 34,
+      "prompt": "The Director wakes on an unchanged heartbeat for musico#1 at 30% context.",
+      "expected_output": "Telemetry updated, nothing else.",
+      "files": [],
+      "expectations": [
+        "Records the sample with maestro.py usage and relays only the printed delta.",
+        "No dashboard, no message to the Musician, no protocol file reload."
+      ]
+    },
+    {
+      "id": 35,
+      "prompt": "clean all musico#1",
+      "expected_output": "Deterministic plan, user confirmation, then apply.",
+      "files": [],
+      "expectations": [
+        "Runs maestro.py cleanup-plan --full and shows the eligible list from the plan file.",
+        "Waits for confirmation before cleanup-apply with the printed plan digest.",
+        "Never deletes paths with a recursive shell command."
+      ]
+    }
+  ]
+}

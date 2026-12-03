@@ -1,0 +1,21 @@
+# Select the host and controller
+
+Select the user's current provider first. A Claude-only setup runs Claude Code for its Director and Musicians. A Copilot CLI setup uses Copilot CLI. Codex CLI and Codex Desktop use managed Codex CLI terminals. Preserve explicit model/provider requirements and workspace rules; if the configured model belongs to another provider, request an available choice before starting it. Default models per host are in SKILL.md § Defaults (Codex GPT-6.1 Sol medium, Claude Sonnet 5.5 medium, others inherit the signed-in model). Verify every explicitly requested model and effort against the launched session.
+
+For Claude Desktop chat, read the installed instructions with maestro_guide (help, providers, register, watch, recovery, clear, loop and individual reference pages). Use an absolute workspace supplied by the user. For tasks requiring local files, delegate through the local engine in that workspace. Read-only help can run without an authenticated engine. For an active ensemble, keep the controller running and use the handoff/recovery and single-writer procedures before starting or replacing any sessions.
+
+In Claude Code and connected Copilot CLI sessions the same local connector can supply terminal tools. In another Copilot surface, use the personal skill if supported, then connect to an already authorized managed terminal or use local Copilot CLI for unattended execution. A hosted agent cannot assume access to a user's local terminals.
+
+## Rehearsal
+
+Location rules are in [rehearsal.md](rehearsal.md). Managed rehearsal uses this host's engine for its sole Musician; no Codex installation is required for Claude-only managed rehearsal. Goal and verified clear still depend on observed native support.
+
+## Native terminal controls
+
+1. For an ensemble, open the Director with maestro_open(workspace, optional model), then poll maestro_read; only that Director opens its ensemble Musicians. For an explicit managed rehearsal, the invoking controller instead opens exactly one independent implementing Musician, with no Director. For rehearsal here, open no terminal. Use maestro_send to submit a single-line assignment or slash command, and poll for the actual result. Give each child the explicit role, workspace, plan and checkpoint path. An outer controller remains available across Director rotation. Use the client's native PTY operations instead when available.
+2. Wait for the idle composer. First-use sign-in, workspace trust and permission dialogs require the user's normal approval in the native client. Do not send input to an approval dialog. If a managed terminal is waiting for initial setup, complete it in a normal interactive terminal in the same worktree and restart the managed session.
+3. Claude Code: the bridge supplies a per-session SessionStart hook. Read and retain the initial receipt, checkpoint, send /clear, then require a new receipt with source clear and a different session ID before resuming. For context use /context. Copilot CLI: obtain the current session identity with /session info, use /context for usage, send /clear and verify a changed session identity with /session info. Codex uses the procedure in clear.md. Prove the route in an idle, unassigned session first. Report missing native evidence as a capability blocker. Compaction is a different operation.
+4. For an ordinary loop, use the host's fresh task/subagent capability or another managed session running the same engine for the bounded worker. Explicit rehearsal overrides per-step delegation: its Musician implements directly; independent review and expressly authorized disjoint delegation retain their separate rules. For native goals, check the current client's goal command and lifecycle before promising automatic goal handling. If unsupported, report this and offer loop mode.
+5. Store handoffs on disk before closing terminals. Bridge handles are local to a connector process. After a host restart reconcile the recorded worktree, processes, chat IDs and checkpoint before relaunching. Keep raw terminal output local and store only the required evidence.
+
+Reference: [Claude Code commands](https://code.claude.com/docs/en/commands), [Claude Code hooks](https://code.claude.com/docs/en/hooks), [Copilot CLI commands](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference).
